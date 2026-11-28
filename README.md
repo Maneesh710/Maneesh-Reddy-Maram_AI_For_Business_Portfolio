@@ -49,4 +49,4 @@ Generative AI tools were used as learning aids throughout the completion of thes
 
 ## Link to the Project Notebooks<br>
 
-- Link to Projects on Google Drive/Google Colab: [View All Projects](https://drive.google.com/drive/folders/15W9VJUekmRE11JTi6WI_gt4N2etis2cT?usp=sharing)<br>
+- Link to Projects on Google Drive: [View All Projects](https://drive.google.com/drive/folders/15W9VJUekmRE11JTi6WI_gt4N2etis2cT?usp=sharing)<br>
