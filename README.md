@@ -2,7 +2,7 @@
 
 ## Maneesh Reddy Maram<br>
 
-## Reflection Section<br>
+## Reflection<br>
 
 Throughout this course, I developed a strong foundation in machine learning, artificial intelligence, and data-driven problem solving. Each project provided hands-on experience working with data, building predictive models, evaluating performance, and interpreting results. The progression of projects helped strengthen both my technical knowledge and practical application of machine learning concepts used in modern business and technology environments.<br>
 
